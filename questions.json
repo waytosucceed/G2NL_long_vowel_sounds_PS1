@@ -1,0 +1,248 @@
+{
+  "heading": "Long Vowel Sound",
+  "topics": [
+    {
+      "heading": "Long Vowel Sound",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/cake.mp3",
+    "options": [
+      { "text": "a", "sound": "" },
+      { "text": "e", "sound": "" },
+      { "text": "i", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/play.mp3",
+    "options": [
+      { "text": "a", "sound": "" },
+      { "text": "e", "sound": "" },
+      { "text": "i", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/rain.mp3",
+    "options": [
+      { "text": "o", "sound": "" },
+      { "text": "i", "sound": "" },
+      { "text": "a", "sound": "" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/tree.mp3",
+    "options": [
+      { "text": "a", "sound": "" },
+      { "text": "e", "sound": "" },
+      { "text": "i", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/read.mp3",
+    "options": [
+      { "text": "e", "sound": "" },
+      { "text": "a", "sound": "" },
+      { "text": "i", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>/",
+    "questionSound": "./assests/sounds/chief.mp3",
+    "options": [
+      { "text": "i", "sound": "" },
+      { "text": "e", "sound": "" },
+      { "text": "a", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/kite.mp3",
+    "options": [
+      { "text": "i", "sound": "" },
+      { "text": "e", "sound": "" },
+      { "text": "o", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/line.mp3",
+    "options": [
+      { "text": "e", "sound": "" },
+      { "text": "i", "sound": "" },
+      { "text": "a", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/boat.mp3",
+    "options": [
+      { "text": "o", "sound": "" },
+      { "text": "a", "sound": "" },
+      { "text": "i", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Hear the word and choose which vowel made the long vowel sound: <br>",
+    "questionSound": "./assests/sounds/home.mp3",
+    "options": [
+      { "text": "u", "sound": "" },
+      { "text": "a", "sound": "" },
+      { "text": "o", "sound": "" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "The word “Few” has a long vowel sound for the vowel “e.”",
+    "questionSound": "",
+    "options": [
+      { "text": "True", "sound": "" },
+      { "text": "False", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "The word “Kind” has a long vowel sound for the vowel “i.”",
+    "questionSound": "",
+    "options": [
+      { "text": "True", "sound": "" },
+      { "text": "False", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "The word “Train” has a long vowel sound for the vowel “a.”",
+    "questionSound": "",
+    "options": [
+      { "text": "True", "sound": "" },
+      { "text": "False", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "The word “Road” has a long vowel sound for the vowel “o.”",
+    "questionSound": "",
+    "options": [
+      { "text": "True", "sound": "" },
+      { "text": "False", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "The word “Mine” has a long vowel sound for the vowel “i.”",
+    "questionSound": "",
+    "options": [
+      { "text": "True", "sound": "" },
+      { "text": "False", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Hear the word and choose the correct spelling: <br>",
+    "questionSound": "./assests/sounds/play.mp3",
+    "options": [
+      { "text": "Plai", "sound": "" },
+      { "text": "Play", "sound": "" },
+      { "text": "Plea", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Hear the word and choose the correct spelling: <br>",
+    "questionSound": "./assests/sounds/rain.mp3",
+    "options": [
+      { "text": "Rain", "sound": "" },
+      { "text": "Rein", "sound": "" },
+      { "text": "Ran", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Hear the word and choose the correct spelling: <br>",
+    "questionSound": "./assests/sounds/read.mp3",
+    "options": [
+      { "text": "Ride", "sound": "" },
+      { "text": "Red", "sound": "" },
+      { "text": "Read", "sound": "" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Hear the word and choose the correct spelling: <br>",
+    "questionSound": "./assests/sounds/kite.mp3",
+    "options": [
+      { "text": "Kight", "sound": "" },
+      { "text": "Kite", "sound": "" },
+      { "text": "Ket", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": "Hear the word and choose the correct spelling: <br>",
+    "questionSound": "./assests/sounds/cube.mp3",
+    "options": [
+      { "text": "Cube", "sound": "" },
+      { "text": "Cub", "sound": "" },
+      { "text": "Cubi", "sound": "" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 21,
+    "question": "What does “chase” mean?",
+    "questionSound": "",
+    "options": [
+      { "text": "To sleep quietly", "sound": "" },
+      { "text": "To run after or try to catch something", "sound": "" },
+      { "text": "To eat quickly", "sound": "" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Which sentence shows the correct use of “scope”?",
+    "questionSound": "",
+    "options": [
+      { "text": "The telescope gives a wide scope of the stars.", "sound": "" },
+      { "text": "I scope my homework quickly.", "sound": "" },
+      { "text": "She likes to scope her toys.", "sound": "" }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
